@@ -10,5 +10,6 @@ _Insert information here about how to use the plugin... once it's ready to be us
 
 If you are interested in contributing to the project, follow these guides for how to get started.
 
+[Installing Wordpress](https://github.com/aprimordialsoup/ps-wp-ean-api/wiki/Installing-WordPress)
 
-
+[Using SourceTree](https://github.com/aprimordialsoup/ps-wp-ean-api/wiki/Using-SourceTree)
