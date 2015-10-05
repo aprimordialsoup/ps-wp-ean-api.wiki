@@ -87,11 +87,23 @@ Once you are happy with all the changes you've made, and all the commits you've 
 Before pushing your changes, however, it is highly recommended that you make sure your code includes any updates that have been made on the server since you last synched your code. In order to do this, first you need to Fetch all the updates.  
 [[images/fetch.png]]  
 And Pull all the changes into your branch if any have been made.  
-[[images/pull.png]]
+[[images/pull_1.png]]
 
 Now you can Push all the changes.  
 [[images/push.png]]
 
 #### Merging Branches
+
+At times there will be changes made to the master branch (or another branch), which you need to pull into your branch in order to continue working. This step is also necessary before you make your final commit and push your changes as you prepare for a pull request.
+
+First you need to Fetch all the updates that have been made.  
+[[images/fetch.png]]  
+Then you need to Pull them down to your computer.  
+[[images/pull.png]]  
+
+Now comes the step where you merge the code from a specific branch (for example 'master'), into yours. You need to right-click on the branch in the left-hand menu, and select "merge ___ into ___":  
+[[images/merge_master_into_branch.png]]
+
+This will pull all the changes from that branch into yours. Now you can make all of your commits, and push your changes to the server, having merged with the current master branch.
 
 #### Creating a Pull Request
