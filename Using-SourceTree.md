@@ -55,25 +55,25 @@ Please use the following naming convention:
 e.g. "FEATURE-widget-ui", "BUG-display-alignment", "FEATURE-123-accessing-hotel-info", etc.
 
 You should be automatically switched to the new branch:  
-[[images/new_branch_feature_123]]
+[[images/new_branch_feature_123.png]]
 
 #### Making Changes
 
 Click to select your branch in the left-hand menu:  
-[[images/selected_branch]]  
+[[images/selected_branch.png]]  
 On the right-hand side, you should see your branch in the graph display.  
-The blue bubbles indicate the state of the branch. The above diagram shows that the new "**FEATURE-123-accessing-hotel-info**" branch, is at the same state as the "**master**" branch - since it was just checked out.
+The blue bubbles indicate the state of the branch. The above diagram shows that the new "**FEATURE-123-accessing-hotel-info**" branch, is at the same state as the "**master**" branch - since it was just checked out.  
 
 #### Committing Changes
 
-Once you make some changes in your branch by adding new files, or by editing some code, click on the "**Uncommitted changes**" line in the graph:
+Once you make some changes in your branch by adding new files, or by editing some code, click on the "**Uncommitted changes**" line in the graph:  
 [[images/uncommitted_changes.png]]  
-Below you will see a list of "Staged Files" and your "Working Files":
+Below you will see a list of "Staged Files" and your "Working Files":  
 [[images/uncommitted_changes_files.png]]  
 This diagram shows that a number of images have been added, and nothing is committed yet.  
 Select the files you wish to commit, and drag them into the "Staged Files" area:  
 [[images/staging_files.png]]  
-Click the "Commit" button:
+Click the "Commit" button:  
 [[images/commit_button.png]]  
 Which will display the "Commit Dialog":  
 [[images/commit_dialog.png]]  
@@ -83,6 +83,14 @@ Commit often, as this ensures a backup of your work is stored in the repo. Since
 #### Pushing Changes to the Repository
 
 Once you are happy with all the changes you've made, and all the commits you've made, you are now ready to push all those commits to the server.
+
+Before pushing your changes, however, it is highly recommended that you make sure your code includes any updates that have been made on the server since you last synched your code. In order to do this, first you need to Fetch all the updates.  
+[[images/fetch.png]]  
+And Pull all the changes into your branch if any have been made.  
+[[images/pull.png]]
+
+Now you can Push all the changes.  
+[[images/push.png]]
 
 #### Merging Branches
 
