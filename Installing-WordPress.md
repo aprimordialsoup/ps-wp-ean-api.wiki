@@ -40,6 +40,12 @@ Click the "Preferences..." button in order to access the settings. You will see 
 "Web Server":  
 [[images/mamp_server.png]]  
 
+
+#### Error Reporting
+
+By default MAMP is set to hide all PHP errors, which makes debugging a nightmare. You will need to turn on error reporting by manually editing a PHP setting in a php.ini file. Find your MAMP installation in your file explorer, and drill down into the /bin/ folder, then into the /php/ folder, then into the /php5.6.10/ folder (if you configured your MAMP as in the images above), then into the /conf/ folder, where you will find "php.ini". Open this file, and scroll down to line 277. You will find a directive that looks like this: "display_errors = Off". Change it to say "display_errors = On", and save your changes. This makes sure that PHP errors are output to the screen.
+
+
 #### Starting MAMP
 
 When you first launch MAMP, you will see the following display in the top-right-hand corner of the application:  
