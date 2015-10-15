@@ -34,7 +34,7 @@ Click the "Preferences..." button in order to access the settings. You will see 
 (these are the default settings for Mac; however, if you click the "Set Web & MySQL ports to 80 & 3306", then you will be set up with the default settings that everyone should use;)  
 [[images/mamp_ports_defaults.png]]  
 
-"PHP":
+"PHP":  
 [[images/mamp_php.png]]  
 
 "Web Server":  
@@ -87,7 +87,7 @@ Unzip the contents of **wordpress-###-en_CA.zip** into the **Document Root** fol
 
 ## Step 3 - Configure WordPress
 
-Once done, navigate to your http://localhost to access your local installation of WordPress. When accessing it for the first time, you will be presented with a screen like this:  
+Once done, navigate to your [http://localhost/](http://localhost/) to access your local installation of WordPress. When accessing it for the first time, you will be presented with a screen like this:  
 [[images/wordpress_welcome.png]]  
 Click the "Let's Go!" button to proceed to the configuration.
 
@@ -108,13 +108,12 @@ For "Password" I used "admin".
 
 Finally click the "Install WordPress" button to finish creating the configuration file.  
 
-You should now see the "Success" screen, and be able to access your WordPress site, as well as the Admin panel using the username and password you created. Test this by navigating to http://localhost/ and you should see your web site's home page with a "Hello World" post. Then go to http://localhost/wp-admin/ and you should see a WordPress login screen, where you can log in using the username/password combo you created above.  
+You should now see the "Success" screen, and be able to access your WordPress site, as well as the Admin panel using the username and password you created. Test this by navigating to [http://localhost/](http://localhost/) and you should see your web site's home page with a "Hello World" post. Then go to [http://localhost/wp-admin/](http://localhost/wp-admin/) and you should see a WordPress login screen, where you can log in using the username/password combo you created above.  
 [[images/wordpress_login.png]]  
 
 The Front-End of the site is what the end-user will be looking at:  
 [[images/wordpress_front_end.png]]  
 Where as the Admin side is what the user of our plugin will be using to administer and configure the settings:  
 [[images/wordpress_admin_side.png]]  
-
 
 
