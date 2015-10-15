@@ -50,10 +50,12 @@ By default MAMP is set to hide all PHP errors, which makes debugging a nightmare
 
 When you first launch MAMP, you will see the following display in the top-right-hand corner of the application:  
 [[images/mamp_stopped.png]]  
-In order to start the Apache (web server) and MySQL (database server), you need to click the "Start Servers" button: [[images/mamp_start_servers.png]]  
+In order to start the Apache (web server) and MySQL (database server), you need to click the "Start Servers" button:  
+[[images/mamp_start_servers.png]]  
 It takes a few moments, but after a while, you should see this:  
 [[images/mamp_started.png]]  
-And if you need to make any changes to the configuration, or restart the server, you will need to click the "Stop Servers" button: [[images/mamp_stop_servers.png]]  
+And if you need to make any changes to the configuration, or restart the server, you will need to click the "Stop Servers" button:  
+[[images/mamp_stop_servers.png]]  
 
 #### Accessing your Local Server
 
