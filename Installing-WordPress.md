@@ -115,6 +115,7 @@ You should now see the "Success" screen, and be able to access your WordPress si
 
 The Front-End of the site is what the end-user will be looking at:  
 [[images/wordpress_front_end.png]]  
+
 Where as the Admin side is what the user of our plugin will be using to administer and configure the settings:  
 [[images/wordpress_admin_side.png]]  
 
